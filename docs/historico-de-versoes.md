@@ -2,6 +2,12 @@
 
 [Voltar ao início](../README.md)
 
+## 1.2.3 (dezembro de 2026)
+
+- Verificação de cancelamentos e substituições na base oficial da NFS-e, com token ou certificado instalado no Windows.
+- Aviso das notas ainda não verificadas.
+- O painel diferencia tributo não informado de valor zero.
+
 ## 1.2.2 (dezembro de 2026)
 
 - Instalador no formato padrão do Windows (MSI).

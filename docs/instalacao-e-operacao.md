@@ -4,7 +4,7 @@
 
 O instalador é de uso interno e não é distribuído aqui.
 
-**Requisitos:** Windows 10 ou 11 de 64 bits, Google Chrome e cerca de 500 MB livres. Não é preciso instalar programas adicionais, nem ter senha de administrador do Windows. A internet só é usada para baixar o instalador e, se você quiser, para receber versões novas.
+**Requisitos:** Windows 10 ou 11 de 64 bits, Google Chrome e cerca de 500 MB livres. Não é preciso instalar programas adicionais, nem ter senha de administrador do Windows. A internet só é usada para baixar o instalador e, se você quiser, para verificar cancelamentos e receber versões novas.
 
 ## Instalar
 

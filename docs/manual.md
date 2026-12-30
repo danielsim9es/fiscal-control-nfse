@@ -4,11 +4,12 @@
 
 ## Rotina sugerida
 
-1. Baixe no Emissor Nacional os XMLs das notas do período e os XMLs dos eventos de cancelamento e substituição.
+1. Baixe no Emissor Nacional os XMLs das notas do período.
 2. Em **Importação de XML**, arraste os arquivos, o ZIP ou a pasta inteira e clique em **Importar**.
-3. Em **Inteligência fiscal**, veja os alertas de prioridade alta.
-4. Em **Conciliação financeira**, informe as datas previstas e registre as baixas.
-5. Exporte os relatórios do mês.
+3. Em **Canceladas e substituídas**, conecte o token e clique em **Verificar cancelamentos**.
+4. Em **Inteligência fiscal**, veja os alertas de prioridade alta.
+5. Em **Conciliação financeira**, informe as datas previstas e registre as baixas.
+6. Exporte os relatórios do mês.
 
 ## Filtros
 
@@ -27,7 +28,19 @@ A barra de filtros é a mesma em todos os módulos e continua valendo quando voc
 
 ## Cancelamentos e substituições
 
-O caminho correto é importar o XML do evento. Uma nota que cita outra como substituída já marca a original. Sem o XML do evento, abra a nota, aba **Eventos**, e registre manualmente. Isso só muda o controle interno, não envia nada ao Emissor Nacional, e pode ser desfeito.
+O XML da nota não muda quando ela é cancelada: o cancelamento fica em um registro separado, chamado evento. Por isso, uma nota cancelada depois da importação continua como autorizada até ser verificada.
+
+Para o sistema reconhecer os cancelamentos:
+
+1. Conecte o token da empresa (e-CNPJ) ao computador. Um certificado instalado no Windows também serve.
+2. Na primeira vez, o administrador abre **Configurações > Certificado para verificar cancelamentos**, clica em **Procurar certificado** e escolhe o da empresa.
+3. Em **Canceladas e substituídas**, clique em **Verificar cancelamentos** e digite o PIN na janela do token, se ela aparecer. A janela pode abrir atrás do navegador.
+
+O sistema consulta cada nota autorizada na base oficial da NFS-e e registra os cancelamentos e as substituições que encontrar. É preciso internet. O sistema não guarda o certificado nem o PIN. Repita a verificação sempre que quiser, por exemplo antes de fechar o mês.
+
+**Atenção:** errar o PIN várias vezes bloqueia o token. Se der erro, confira o PIN antes de tentar de novo.
+
+O XML do evento também pode ser importado, se você tiver. Uma nota que cita outra como substituída já marca a original. Sem nenhuma dessas opções, abra a nota, aba **Eventos**, e registre manualmente. Isso só muda o controle interno, não envia nada ao Emissor Nacional, e pode ser desfeito.
 
 ## Conciliação
 

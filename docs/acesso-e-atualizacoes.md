@@ -11,7 +11,7 @@ A apresentação é pública e o sistema é privado. São dois repositórios:
 
 ## Chave de acesso
 
-O sistema instalado busca versões novas com uma **chave de acesso** do GitHub (token *fine-grained*). Ela é opcional: sem chave, o sistema funciona normalmente e não acessa a internet.
+O sistema instalado busca versões novas com uma **chave de acesso** do GitHub (token *fine-grained*). Ela é opcional: sem chave, o sistema funciona normalmente e não procura versões novas.
 
 - **Só lê:** tem a permissão *Contents: Read-only* e vale para um único repositório.
 - **Vence:** o prazo é definido na criação, e o administrador é avisado nos 15 dias anteriores.
