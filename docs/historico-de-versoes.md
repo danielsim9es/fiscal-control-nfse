@@ -1,0 +1,19 @@
+# Histórico de versões
+
+[Voltar ao início](../README.md)
+
+## 1.2.0 (dezembro de 2026)
+
+- Instalador para Windows, sem senha de administrador.
+- Atualização em Configurações, com chave de acesso opcional.
+- Backup antes de atualizar e volta automática se a versão nova não abrir.
+- Dados em pasta separada do programa.
+- Corrigido o texto ilegível no topo da tela Backup.
+
+## 1.1.0 (dezembro de 2026)
+
+- Visual em azul com layout em camadas, nos temas claro e escuro.
+
+## 1.0.0 (dezembro de 2026)
+
+- Importação, dashboard, relatórios, conciliação, inteligência fiscal, IBS e CBS, usuários, backup e restauração.
