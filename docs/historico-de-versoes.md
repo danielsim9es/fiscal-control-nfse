@@ -2,6 +2,12 @@
 
 [Voltar ao início](../README.md)
 
+## 1.2.4 (dezembro de 2026)
+
+- Notas do Simples Nacional: leitura da alíquota total do XML e valor do Simples de cada nota.
+- Divisão calculada entre ISS, PIS, COFINS, CSLL, IRPJ e INSS patronal, conforme o anexo informado em Configurações.
+- Relatório Simples Nacional, também no Excel.
+
 ## 1.2.3 (dezembro de 2026)
 
 - Verificação de cancelamentos e substituições na base oficial da NFS-e, com token ou certificado instalado no Windows.
