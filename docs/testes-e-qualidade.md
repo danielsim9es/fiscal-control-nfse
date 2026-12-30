@@ -4,7 +4,7 @@
 
 | Verificação | O que confere |
 |---|---|
-| 74 testes automáticos | Leitura do XML, eventos, duplicidade, filtros, relatórios, Excel, PDF, conciliação, perfis, backup, restauração e atualizações |
+| 76 testes automáticos | Leitura do XML, eventos, duplicidade, filtros, relatórios, Excel, PDF, conciliação, perfis, backup, restauração e atualizações |
 | Interface | Verificação de tipos e uso das telas no navegador, no computador e no celular |
 | Instalador | Instalar, abrir, atualizar, reinstalar por cima e desinstalar sem perder os dados |
 | Atualização | Chave recusada, pacote alterado recusado e volta automática de uma versão com defeito |

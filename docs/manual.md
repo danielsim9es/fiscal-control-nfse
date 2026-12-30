@@ -48,6 +48,8 @@ Use **Cadastrar a partir das notas** para criar os serviços com os códigos dos
 
 Cinco senhas erradas bloqueiam o usuário por 15 minutos. A tela bloqueia por inatividade no tempo definido em **Configurações**. Em **Registros** ficam os acessos e as operações.
 
-## Logomarca
+## Nome e logomarca
+
+Em **Configurações**, preencha **Nome da empresa** e, se quiser, a descrição. Eles aparecem no menu, nos PDFs e no Excel.
 
 Em **Configurações > Logomarca**, envie o arquivo oficial em PNG ou JPG. Ele aparece na entrada, no menu, nos PDFs e no Excel, sem alteração.

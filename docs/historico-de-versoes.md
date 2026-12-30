@@ -2,6 +2,10 @@
 
 [Voltar ao início](../README.md)
 
+## 1.2.1 (dezembro de 2026)
+
+- Nome e descrição da empresa informados em Configurações, exibidos no menu, nos PDFs e no Excel.
+
 ## 1.2.0 (dezembro de 2026)
 
 - Instalador para Windows, sem senha de administrador.
