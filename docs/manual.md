@@ -87,7 +87,19 @@ Se os outros computadores não conseguirem abrir, o Firewall do Windows pode est
 
 Se aparecer "Acesso não permitido" para alguém do escritório, abra a mesma tela no computador do sistema: o endereço estará em **Computadores barrados**. Clique em **Permitir** só se reconhecer quem tentou. Isso acontece, por exemplo, com VPN.
 
-Outros acessos de fora da rede do escritório são recusados. A conexão dentro da rede não é criptografada: não use em Wi-Fi de visitantes. Escolher certificado, restaurar backup e instalar versões só funcionam no computador do sistema, e é nele que aparece a janela do PIN.
+Outros acessos de fora da rede do escritório são recusados. A conexão dentro da rede não é criptografada: não use em Wi-Fi de visitantes. Escolher certificado, restaurar backup e instalar versões só funcionam no computador do sistema.
+
+### Usar o token no computador de cada pessoa
+
+Quem tem o token no próprio computador pode buscar notas e verificar cancelamentos por ele. O PIN é digitado só ali e não passa pela rede.
+
+1. No computador do sistema, ligue o acesso pela rede e crie um usuário para a pessoa, com o perfil **Fiscal**.
+2. No computador da pessoa, instale o Fiscal Control com o mesmo instalador e conecte o token.
+3. Na tela **Primeiro acesso**, não crie o administrador: clique em **Usar só o token deste computador**.
+4. Informe o endereço do sistema, o usuário e a senha dela, clique em **Procurar o token**, escolha o certificado e clique em **Ligar ao sistema**.
+5. Daí em diante, o atalho **Fiscal Control** desse computador abre o sistema do outro. Entre com o mesmo usuário e use **Buscar notas** normalmente.
+
+O token só é usado por quem o ligou e no computador dessa pessoa. O administrador vê e retira os tokens em **Configurações > Tokens em outros computadores**. A busca automática diária continua usando só o certificado escolhido no computador do sistema. Se nada acontecer, abra `http://localhost:8765` no computador da pessoa: a tela mostra se ele está ligado ao sistema e o motivo da falha.
 
 ## Nome e logomarca
 

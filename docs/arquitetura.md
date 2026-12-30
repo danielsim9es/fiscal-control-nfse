@@ -32,6 +32,6 @@ flowchart LR
 
 ## Limites
 
-- Uma instalação por escritório; as outras pessoas usam pelo navegador, com o acesso pela rede ligado.
+- Uma instalação por escritório; as outras pessoas usam pelo navegador, com o acesso pela rede ligado. Quem usa o token no próprio computador instala o mesmo programa lá, só como conector, sem dados fiscais.
 - Lê somente a NFS-e do padrão nacional. Leiautes municipais antigos (ABRASF) são recusados com aviso.
 - Não emite notas, não consulta o portal nacional e não acompanha guias pagas.

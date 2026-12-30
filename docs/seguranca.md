@@ -22,6 +22,7 @@ O servidor confere o perfil em cada rota.
 
 - De fábrica, atende somente 127.0.0.1. O administrador pode ligar o acesso pela rede do escritório, que aceita só endereços internos e as faixas que ele permitir, e continua exigindo usuário e senha.
 - Na rede, a conexão é HTTP, sem criptografia: use só em rede de confiança.
+- O token no computador de cada pessoa é usado só por quem o ligou. O PIN não passa pela rede, e o conector aceita apenas consultas de leitura à base oficial.
 - Escolher certificado, restaurar backup, instalar versões e ligar o acesso pela rede só funcionam no computador do sistema.
 - Operações de escrita exigem um cabeçalho próprio, o que impede outro site de usar a sessão.
 - XML com DTD é recusado, ZIPs têm limites de tamanho e textos do XML nunca viram fórmula no Excel.
