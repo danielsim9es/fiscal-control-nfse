@@ -65,4 +65,4 @@ Cinco senhas erradas bloqueiam o usuário por 15 minutos. A tela bloqueia por in
 
 Em **Configurações**, preencha **Nome da empresa** e, se quiser, a descrição. Eles aparecem no menu, nos PDFs e no Excel.
 
-Em **Configurações > Logomarca**, envie o arquivo oficial em PNG ou JPG. Ele aparece na entrada, no menu, nos PDFs e no Excel, sem alteração.
+Em **Configurações > Logomarca**, envie o arquivo oficial em PNG ou JPG. Ele aparece na entrada, no menu, nos PDFs e no Excel. As margens vazias em volta do desenho são ignoradas na exibição; o arquivo enviado não é alterado.

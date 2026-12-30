@@ -2,6 +2,10 @@
 
 [Voltar ao início](../README.md)
 
+## 1.2.5 (dezembro de 2026)
+
+- A logomarca aparece maior e bem enquadrada: as margens vazias da imagem são ignoradas.
+
 ## 1.2.4 (dezembro de 2026)
 
 - Notas do Simples Nacional: leitura da alíquota total do XML e valor do Simples de cada nota.
