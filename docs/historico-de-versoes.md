@@ -2,6 +2,10 @@
 
 [Voltar ao início](../README.md)
 
+## 1.5.1 (dezembro de 2026)
+
+- Abertura mais rápida nos outros computadores da rede.
+
 ## 1.5.0 (dezembro de 2026)
 
 - Busca de notas e verificação de cancelamentos com o token ligado no computador de cada pessoa.
