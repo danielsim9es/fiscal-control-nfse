@@ -2,6 +2,10 @@
 
 [Voltar ao início](../README.md)
 
+## 1.3.1 (dezembro de 2026)
+
+- Corrigida a busca de notas, que a base oficial recusava com o código 400.
+
 ## 1.3.0 (dezembro de 2026)
 
 - Busca das notas emitidas e dos cancelamentos na base oficial da NFS-e, com o certificado da empresa, por botão e uma vez por dia.
