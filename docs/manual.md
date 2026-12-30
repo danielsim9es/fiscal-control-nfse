@@ -26,14 +26,25 @@ A barra de filtros é a mesma em todos os módulos e continua valendo quando voc
 - Arquivos com erro aparecem com o motivo e podem ser reprocessados.
 - São lidas somente NFS-e do padrão nacional. Notas de leiaute municipal antigo (ABRASF) são recusadas com aviso.
 
+## Buscar as notas com o certificado
+
+Com o token (ou certificado instalado no Windows) da empresa, o sistema busca na base oficial da NFS-e as notas que a empresa emitiu e os cancelamentos, sem precisar baixar XML.
+
+1. Na primeira vez, o administrador abre **Configurações > Certificado da empresa**, clica em **Procurar certificado** e escolhe o da empresa.
+2. Em **Importação de XML**, clique em **Buscar notas** e digite o PIN na janela do token, se ela aparecer.
+
+A primeira busca percorre todo o histórico disponível e pode demorar. As seguintes trazem só o que é novo. Notas já importadas não são duplicadas, e notas recebidas de fornecedores não entram no sistema.
+
+Depois da primeira busca completa, o sistema repete a busca uma vez por dia, quando estiver aberto e com o token conectado. O programa do token pode pedir o PIN. Para desligar, use **Configurações > Busca automática de notas**.
+
 ## Cancelamentos e substituições
 
 O XML da nota não muda quando ela é cancelada: o cancelamento fica em um registro separado, chamado evento. Por isso, uma nota cancelada depois da importação continua como autorizada até ser verificada.
 
-Para o sistema reconhecer os cancelamentos:
+**Buscar notas** já traz os cancelamentos. Para conferir também as notas que foram importadas por arquivo:
 
 1. Conecte o token da empresa (e-CNPJ) ao computador. Um certificado instalado no Windows também serve.
-2. Na primeira vez, o administrador abre **Configurações > Certificado para verificar cancelamentos**, clica em **Procurar certificado** e escolhe o da empresa.
+2. Na primeira vez, o administrador abre **Configurações > Certificado da empresa**, clica em **Procurar certificado** e escolhe o da empresa.
 3. Em **Canceladas e substituídas**, clique em **Verificar cancelamentos** e digite o PIN na janela do token, se ela aparecer. A janela pode abrir atrás do navegador.
 
 O sistema consulta cada nota autorizada na base oficial da NFS-e e registra os cancelamentos e as substituições que encontrar. É preciso internet. O sistema não guarda o certificado nem o PIN. Repita a verificação sempre que quiser, por exemplo antes de fechar o mês.
@@ -65,4 +76,4 @@ Cinco senhas erradas bloqueiam o usuário por 15 minutos. A tela bloqueia por in
 
 Em **Configurações**, preencha **Nome da empresa** e, se quiser, a descrição. Eles aparecem no menu, nos PDFs e no Excel.
 
-Em **Configurações > Logomarca**, envie o arquivo oficial em PNG ou JPG. Ele aparece na entrada, no menu, nos PDFs e no Excel. As margens vazias em volta do desenho são ignoradas na exibição; o arquivo enviado não é alterado.
+Em **Configurações > Logomarca**, envie o arquivo oficial em PNG ou JPG. Ele aparece na entrada, no menu, nos PDFs e no Excel. As margens vazias em volta do desenho são ignoradas na exibição; o arquivo enviado não é alterado. Na tela, o logo aparece branco sobre o fundo azul; para ver as cores originais, mude **Configurações > Logomarca na tela**. Nos PDFs e no Excel, as cores são sempre as originais.

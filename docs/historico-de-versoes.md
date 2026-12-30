@@ -2,6 +2,11 @@
 
 [Voltar ao início](../README.md)
 
+## 1.3.0 (dezembro de 2026)
+
+- Busca das notas emitidas e dos cancelamentos na base oficial da NFS-e, com o certificado da empresa, por botão e uma vez por dia.
+- Logomarca integrada ao fundo azul, sem quadro branco.
+
 ## 1.2.5 (dezembro de 2026)
 
 - A logomarca aparece maior e bem enquadrada: as margens vazias da imagem são ignoradas.
