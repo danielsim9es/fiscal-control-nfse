@@ -85,7 +85,9 @@ O computador do sistema precisa estar ligado e com o sistema aberto. Prefira o e
 
 Se os outros computadores não conseguirem abrir, o Firewall do Windows pode estar bloqueando. Peça a quem administra a rede para liberar a porta mostrada no endereço, em TCP, só para a rede local.
 
-Acessos de fora da rede do escritório são recusados. A conexão dentro da rede não é criptografada: não use em Wi-Fi de visitantes. Escolher certificado, restaurar backup e instalar versões só funcionam no computador do sistema, e é nele que aparece a janela do PIN.
+Se aparecer "Acesso não permitido" para alguém do escritório, abra a mesma tela no computador do sistema: o endereço estará em **Computadores barrados**. Clique em **Permitir** só se reconhecer quem tentou. Isso acontece, por exemplo, com VPN.
+
+Outros acessos de fora da rede do escritório são recusados. A conexão dentro da rede não é criptografada: não use em Wi-Fi de visitantes. Escolher certificado, restaurar backup e instalar versões só funcionam no computador do sistema, e é nele que aparece a janela do PIN.
 
 ## Nome e logomarca
 

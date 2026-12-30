@@ -2,6 +2,10 @@
 
 [Voltar ao início](../README.md)
 
+## 1.4.1 (dezembro de 2026)
+
+- Acesso pela rede: o administrador pode permitir, em Configurações, um computador que foi barrado.
+
 ## 1.4.0 (dezembro de 2026)
 
 - Acesso por outros computadores da rede do escritório, ligado em Configurações, com usuário por pessoa.

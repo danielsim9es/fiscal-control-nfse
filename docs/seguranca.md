@@ -20,7 +20,7 @@ O servidor confere o perfil em cada rota.
 
 ## Aplicação
 
-- De fábrica, atende somente 127.0.0.1. O administrador pode ligar o acesso pela rede do escritório, que aceita só endereços internos e continua exigindo usuário e senha.
+- De fábrica, atende somente 127.0.0.1. O administrador pode ligar o acesso pela rede do escritório, que aceita só endereços internos e as faixas que ele permitir, e continua exigindo usuário e senha.
 - Na rede, a conexão é HTTP, sem criptografia: use só em rede de confiança.
 - Escolher certificado, restaurar backup, instalar versões e ligar o acesso pela rede só funcionam no computador do sistema.
 - Operações de escrita exigem um cabeçalho próprio, o que impede outro site de usar a sessão.
