@@ -38,7 +38,7 @@ Todas as imagens estão na [galeria](docs/telas.md).
 | Servidor | Python 3.13, FastAPI |
 | Banco de dados | SQLite |
 | Documentos | lxml (XML), openpyxl (Excel), ReportLab (PDF) |
-| Distribuição | Instalador para Windows (NSIS) e atualização assinada |
+| Distribuição | Instalador para Windows (MSI) e atualização assinada |
 
 ## Documentação
 

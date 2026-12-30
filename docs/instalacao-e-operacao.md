@@ -8,9 +8,9 @@ O instalador é de uso interno e não é distribuído aqui.
 
 ## Instalar
 
-1. Baixe `Instalar-Fiscal-Control.exe` do repositório privado de versões.
-2. Execute o arquivo. Ele não pede senha de administrador. Marque **Abrir ao ligar o computador** se quiser o sistema sempre pronto.
-3. Na última tela, deixe marcado **Abrir o Fiscal Control agora**. Depois, use o atalho **Fiscal Control** na área de trabalho.
+1. Baixe `Instalar-Fiscal-Control.msi` do repositório privado de versões.
+2. Execute o arquivo e aguarde a barra de progresso. Se uma versão anterior estiver aberta, ela é fechada sozinha.
+3. No fim, o sistema abre no navegador. Depois, use o atalho **Fiscal Control** na área de trabalho.
 4. Na primeira tela, crie o administrador e informe o CNPJ da empresa emitente.
 
 | Item | Local |
@@ -22,7 +22,10 @@ Atualizar, reinstalar ou desinstalar o programa não apaga a pasta de dados.
 
 ## Se o Windows mostrar um aviso
 
-O instalador não tem assinatura digital comercial. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e **Executar assim mesmo**. Em computadores administrados por uma equipe de TI, o antivírus pode exigir liberação da pasta.
+O instalador não tem assinatura digital comercial, e isso pode gerar dois avisos diferentes:
+
+- **"O Windows protegeu o computador"**: clique em **Mais informações** e **Executar assim mesmo**.
+- **Vírus ou ameaça detectada**: não libere o arquivo. Anote o nome da ameaça em **Segurança do Windows > Proteção contra vírus e ameaças > Histórico de proteção** e peça a conferência.
 
 ## Atalhos do menu Iniciar
 
@@ -32,7 +35,10 @@ O instalador não tem assinatura digital comercial. Se aparecer "O Windows prote
 | Encerrar o Fiscal Control | Encerra o serviço local. Fechar o Chrome não encerra. |
 | Fazer backup | Faz um backup sem precisar entrar no sistema. |
 | Redefinir senha | Cria nova senha para um usuário que esqueceu a dele. |
-| Desinstalar | Remove o programa e mantém os dados. |
+
+Para remover o programa, use **Configurações do Windows > Aplicativos > Fiscal Control > Desinstalar**. Os dados são mantidos.
+
+Para abrir o sistema ao ligar o computador, pressione `Windows + R`, digite `shell:startup` e copie para essa pasta o atalho **Fiscal Control** da área de trabalho.
 
 ## Mudar de computador
 
