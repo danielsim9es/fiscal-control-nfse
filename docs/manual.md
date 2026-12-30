@@ -72,6 +72,21 @@ Use **Cadastrar a partir das notas** para criar os serviços com os códigos dos
 
 Cinco senhas erradas bloqueiam o usuário por 15 minutos. A tela bloqueia por inatividade no tempo definido em **Configurações**. Em **Registros** ficam os acessos e as operações.
 
+## Acesso por outros computadores
+
+Outras pessoas da mesma rede podem usar o sistema pelo navegador, sem instalar nada.
+
+1. No computador onde o sistema está instalado, abra **Configurações > Acesso por outros computadores** e clique em **Ligar acesso pela rede**.
+2. Se o Windows perguntar, permita o acesso em redes privadas. Isso pode pedir a senha de administrador do Windows.
+3. Em **Configurações > Usuários**, crie um usuário para cada pessoa.
+4. Nos outros computadores, abra no navegador o endereço que aparece na tela.
+
+O computador do sistema precisa estar ligado e com o sistema aberto. Prefira o endereço com o nome do computador, porque o número pode mudar.
+
+Se os outros computadores não conseguirem abrir, o Firewall do Windows pode estar bloqueando. Peça a quem administra a rede para liberar a porta mostrada no endereço, em TCP, só para a rede local.
+
+Acessos de fora da rede do escritório são recusados. A conexão dentro da rede não é criptografada: não use em Wi-Fi de visitantes. Escolher certificado, restaurar backup e instalar versões só funcionam no computador do sistema, e é nele que aparece a janela do PIN.
+
 ## Nome e logomarca
 
 Em **Configurações**, preencha **Nome da empresa** e, se quiser, a descrição. Eles aparecem no menu, nos PDFs e no Excel.

@@ -32,6 +32,6 @@ flowchart LR
 
 ## Limites
 
-- Uma instalação por computador, sem uso simultâneo pela rede.
+- Uma instalação por escritório; as outras pessoas usam pelo navegador, com o acesso pela rede ligado.
 - Lê somente a NFS-e do padrão nacional. Leiautes municipais antigos (ABRASF) são recusados com aviso.
 - Não emite notas, não consulta o portal nacional e não acompanha guias pagas.
